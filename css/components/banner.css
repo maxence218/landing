@@ -1,0 +1,32 @@
+.banner{
+  background-image: url(/landing/images/background.png);
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: 0px -200px;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.banner h1 p{
+  text-shadow: 1px 1px 1px rgba(1, 1, 1, 0.9);
+}
+
+.banner .reservation{
+  display: flex;
+}
+
+.btn-pseudo-white{
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid black;
+  background-color: antiquewhite;
+  color: black;
+  border-radius: 20px;
+}
+
+.banner .container{
+  height: -webkit-fill-available;
+  justify-content: space-around;
+  align-items: center;
+}
